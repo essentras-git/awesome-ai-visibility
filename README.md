@@ -94,6 +94,7 @@ Tools that monitor how brands appear in AI answers. Listed alphabetically, with 
 
 ## Free checkers
 
+- [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for checking crawlability, structured data and AI-search readiness.
 - [Essentras AI Visibility Score](https://essentras.com/tools/ai-visibility-score) - Free check of whether AI assistants are likely to cite a given site.
 - [HubSpot AI Search Grader](https://www.hubspot.com/aeo-grader) - Free brand check for how a business shows up in AI search.
 - [Rich Results Test](https://search.google.com/test/rich-results) - Google's tool for testing whether a page's structured data can be parsed.
