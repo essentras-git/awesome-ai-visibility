@@ -72,6 +72,7 @@ This list collects foundational explainers, research, official platform document
 Tools that monitor how brands appear in AI answers. Listed alphabetically, with no endorsement implied.
 
 - [Ahrefs Brand Radar](https://ahrefs.com/brand-radar) - Ahrefs feature for studying a brand's mentions and visibility in AI answers.
+- [Am I the Answer](https://amitheanswer.com/) - AI visibility audit that checks whether ChatGPT, Perplexity, Google AI Overviews and Claude name a local business for the questions its customers ask, and shows which competitors are recommended instead.
 - [AthenaHQ](https://athenahq.ai/) - Platform for tracking and optimizing brand presence in AI search.
 - [Bluefish](https://bluefishai.com/) - Enterprise platform focused on how brands appear across AI assistants.
 - [BrightEdge](https://www.brightedge.com/) - Enterprise SEO platform that also covers AI search visibility.
